@@ -13,7 +13,8 @@ sampler = pd.read_csv("C:\\Users\\adity\\OneDrive\\Documents(1)\\Programming\\La
 # print(sampler.iloc[:,0])
 # # On its own, the : operator, which also comes from native Python, means "everything". When combined with other selectors, however, it can be used to indicate a range of values. For example, to select the country column from just the first, second, and third row, we would do:
 # print(sampler.iloc[:3,0])
-# print(sampler.iloc[1:3,0])
+# print(sampler.iloc[1:3])
+print(sampler.iloc[1:3,0])
 # print(sampler.iloc[[0,1,2],0])
 # Finally, it's worth knowing that negative numbers can be used in selection. This will start counting forwards from the end of the values. So for example here are the last five elements of the dataset.
-print(sampler.iloc[-3:])
+# print(sampler.iloc[-3:])
